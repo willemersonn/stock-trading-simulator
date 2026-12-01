@@ -1,0 +1,9 @@
+trader_id,name,type,cash
+MM1,Hurricane Market Makers,Institutional,5000000
+INST1,Biscayne Capital,Institutional,2000000
+INST2,North Star Asset Mgmt,Institutional,1500000
+R1,Will,Retail,50000
+R2,Partner,Retail,50000
+R3,Alex,Retail,25000
+R4,Jordan,Retail,25000
+R5,Sam,Retail,10000

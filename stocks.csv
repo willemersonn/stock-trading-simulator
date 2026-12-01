@@ -1,0 +1,11 @@
+ticker,name,sector,price
+AAPL,Apple Inc.,Technology,228.50
+MSFT,Microsoft Corp.,Technology,415.20
+NVDA,NVIDIA Corp.,Technology,135.80
+JPM,JPMorgan Chase & Co.,Financials,232.10
+GS,Goldman Sachs Group,Financials,560.40
+UNH,UnitedHealth Group,Healthcare,590.75
+JNJ,Johnson & Johnson,Healthcare,155.30
+XOM,Exxon Mobil Corp.,Energy,118.60
+NKE,Nike Inc.,Consumer,78.90
+COST,Costco Wholesale,Consumer,905.25
