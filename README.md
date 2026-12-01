@@ -4,7 +4,7 @@ A simulated stock exchange built in Python. Traders place buy and sell orders, a
 engine pairs buyers with sellers, prices move with every trade, and a Pandas report analyzes the
 session at the end.
 
-Built for our Python class pair-programming capstone by **[Your Name]** and **[Partner's Name]**.
+Built for our Python class pair-programming capstone by **Will Emerson** and **Aidan Smith**.
 
 ## Features
 - **10 listed stocks** across 5 sectors, loaded from CSV files
